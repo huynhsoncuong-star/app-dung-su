@@ -1,7 +1,7 @@
 {
- "cap_nhat": "2026-12-23",
+ "cap_nhat": "2026-12-24",
  "ban_con_hieu_luc": [
-  "v1.5.1-20261223"
+  "v1.5.1-20261224"
  ],
  "loi_nhan": "Đã có bản mới với quy tắc cập nhật. Bấm «Mở bản mới» để dùng; mã truy cập của bạn vẫn giữ nguyên, không cần nhập lại.",
  "ghi_chu_noi_bo": "Thu hồi thêm bản nào: xoá mã bản đó khỏi ban_con_hieu_luc rồi tải lại tệp này, hoặc nhập mã bản vào mục 'Thu hồi theo BẢN' ở trang quản trị."
