@@ -3,6 +3,6 @@
  "ban_con_hieu_luc": [
   "v1.5.1-20261223"
  ],
- "loi_nhan": "Bản này đã được thu hồi ngày 23/12/2026. Hãy mở bản mới.",
+ "loi_nhan": "Đã có bản mới với quy tắc cập nhật. Bấm «Mở bản mới» để dùng; mã truy cập của bạn vẫn giữ nguyên, không cần nhập lại.",
  "ghi_chu_noi_bo": "Thu hồi thêm bản nào: xoá mã bản đó khỏi ban_con_hieu_luc rồi tải lại tệp này, hoặc nhập mã bản vào mục 'Thu hồi theo BẢN' ở trang quản trị."
 }
