@@ -1,5 +1,5 @@
 // Dụng Sự Phúc Minh — bộ nhớ đệm riêng, tiền tố 'dungsu-'
-const CACHE='dungsu-v151-20261224', PFX='dungsu-';
+const CACHE='dungsu-v151-20261224-2', PFX='dungsu-';
 const CORE=['./','./index.html','./manifest.json','./icon-192.png','./icon-512.png','./icon-180.png'];
 self.addEventListener('install',e=>{self.skipWaiting();
   e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE).catch(()=>{})));});
